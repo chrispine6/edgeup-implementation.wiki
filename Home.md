@@ -1,7 +1,3 @@
-# edgeUp documentation
-
-this folder contains docs for the main system components.
-
 ## docs overview
 
 ### [authentication](./authentication.md)
