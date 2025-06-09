@@ -1,5 +1,3 @@
-# file upload and processing
-
 uploads pdfs and images, extracts text with ocr, creates embeddings, stores in pinecone + mongodb.
 
 ## supported files
