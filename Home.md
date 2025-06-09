@@ -4,13 +4,13 @@ this folder contains docs for the main system components.
 
 ## docs overview
 
-### 🔐 [authentication](./authentication.md)
+### [authentication](./authentication.md)
 firebase auth with google oauth, mongodb user storage, frontend/backend auth flow
 
-### 📁 [file upload & processing](./upload.md)
+### [file upload & processing](./upload.md)
 upload pipeline: pdf/image support, text extraction, ocr, chunking, embeddings, vector storage
 
-### 💬 [query processing & chat](./query.md)
+### [query processing & chat](./query.md)
 semantic search with vector embeddings, openai gpt responses, conversation context, source attribution
 
 ## system architecture
