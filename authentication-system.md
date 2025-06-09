@@ -1,5 +1,3 @@
-# authentication system
-
 firebase auth + mongodb user storage.
 
 ## overview
